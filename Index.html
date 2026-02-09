@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Free Online Image Compressor – Reduce Image Size</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f8}
+.container{max-width:900px;margin:auto;padding:15px}
+.tool-box{background:#fff;padding:20px;border-radius:8px;text-align:center}
+.ad{margin:20px 0;text-align:center}
+@media(max-width:768px){.desktop{display:none}}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 style="text-align:center">Image Compressor Tool</h1>
+
+<!-- AD 1 -->
+<div class="ad desktop">
+<iframe src="https://www.highperformanceformat.com/1f6e9bb7b7bfb4cda1c2f4cc374893d9/invoke.js"
+width="728" height="90" frameborder="0"></iframe>
+</div>
+
+<div class="tool-box">
+<input type="file" id="upload" accept="image/*"><br><br>
+<img id="preview" style="max-width:100%"><br><br>
+<button onclick="compress()">Compress Image</button>
+
+<!-- AD 2 -->
+<div class="ad desktop">
+<iframe src="https://www.highperformanceformat.com/1f6e9bb7b7bfb4cda1c2f4cc374893d9/invoke.js"
+width="728" height="90" frameborder="0"></iframe>
+</div>
+
+<br>
+<a id="download"></a>
+</div>
+
+<!-- AD 3 -->
+<div class="ad desktop">
+<iframe src="https://www.highperformanceformat.com/1f6e9bb7b7bfb4cda1c2f4cc374893d9/invoke.js"
+width="728" height="90" frameborder="0"></iframe>
+</div>
+
+</div>
+
+<script>
+let img=document.getElementById("preview");
+document.getElementById("upload").onchange=e=>{
+ img.src=URL.createObjectURL(e.target.files[0]);
+}
+function compress(){
+ let c=document.createElement("canvas");
+ let x=c.getContext("2d");
+ c.width=img.naturalWidth;
+ c.height=img.naturalHeight;
+ x.drawImage(img,0,0);
+ let d=document.getElementById("download");
+ d.href=c.toDataURL("image/jpeg",0.5);
+ d.innerText="Download Compressed Image";
+ d.download="compressed.jpg";
+}
+</script>
+
+<!-- MONETAG POPUNDER -->
+<script>
+(function(s){
+ s.dataset.zone='10500358';
+ s.src='https://al5sm.com/tag.min.js';
+})([document.body].pop().appendChild(document.createElement('script')));
+</script>
+
+</body>
+</html>
